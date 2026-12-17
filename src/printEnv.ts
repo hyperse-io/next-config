@@ -1,4 +1,4 @@
-import { cyan } from 'picocolors';
+import pc from 'picocolors';
 import type { z, ZodSafeParseSuccess, ZodType } from 'zod';
 
 /**
@@ -10,7 +10,7 @@ export const printEnv = <T extends ZodType>(
   section: string,
   zodSafeParseSuccess: ZodSafeParseSuccess<z.output<T>>
 ) => {
-  const prefix = cyan('- info'.padEnd(7));
+  const prefix = pc.cyan('- info'.padEnd(7));
   console.info(prefix.concat(`${section} validation successful:`));
   for (const [key, value] of Object.entries(
     zodSafeParseSuccess.data as Record<string, unknown>
