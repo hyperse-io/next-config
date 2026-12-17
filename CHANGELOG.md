@@ -1,5 +1,15 @@
 # @hyperse/next-config
 
+## 1.0.9
+
+### Patch Changes
+
+- [`90d4f4a`](https://github.com/hyperse-io/next-config/commit/90d4f4ac4be9d597b81d85ac4bf5afd9e8cbb5f1) Thanks [@tianyingchun](https://github.com/tianyingchun)! - fix: use default import for `picocolors` so the ESM build works at runtime
+
+  - Fix `printEnv` to import `picocolors` via its default export, avoiding the Node ESM error `Named export 'cyan' not found` when loading `dist/index.js`
+  - Upgrade toolchain and dev dependencies (Yarn 4.19, Changesets 3.2, Commitizen 6, ESLint 10, Next 16, Vitest 5, tsup 9)
+  - Align CI Node.js version to 22.x and update the Changesets config schema URL
+
 ## 1.0.8
 
 ### Patch Changes
